@@ -1,0 +1,6 @@
+{
+  "name": "Metro Worldwide",
+  "description": "Landing page for an Umrah travel agency featuring packages, testimonials, and gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
